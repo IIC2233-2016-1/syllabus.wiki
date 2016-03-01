@@ -2,6 +2,14 @@ Bienvenidos al curso de Programación Avanzada. Este curso está especialmente e
 
 A menos que sepas bien como es este curso te recomendamos leer esta guía en el orden en que está.
 
+### Contenidos
+
+- [Modalidad de las clases](#modalidad-de-las-clases)
+- [Modalidad de entrega de actividades y tareas](#modalidad-de-entrega-de-actividades-y-tareas)
+- [Modalidad de corrección y recorrección](#modalidad-de-corrección-y-recorrección)
+- [Cuerpo de Ayudantes](#cuerpo-de-ayudantes)
+- [Cómo pedir ayuda](#cómo-pedir-ayuda)
+
 ### Modalidad de las clases
 
 Este curso sigue la modalidad de "Flipped Classroom". En la práctica esto significa que cada estudiante deberá estudiar los contenidos antes de las clases y en las cátedras se tienen actividades donde se resuelven dudas con los ayudantes y el profesor. También podrían haber controles sorpresa sobre la materia o lecturas anexas.
@@ -57,3 +65,5 @@ Los ayudantes que van a las cátedras pueden pertenecer a cualquiera de las áre
 ### Cómo pedir ayuda
 
 La página de [issues](https://github.com/IIC2233-2016-1/syllabus/issues) se utilizará como foro para preguntas. Si la pregunta es de contenido es muy probable que te conteste un docencio, mientras que si es de una tarea es probable que te conteste un tareo.
+
+Envía un mail a un ayudante sólo cuando se trate de algo muy particular. La gracia del foro es que tus compañeros también se benefician de las dudas, y tienes una respuesta más rápido.
