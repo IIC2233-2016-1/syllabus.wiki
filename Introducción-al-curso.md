@@ -38,7 +38,7 @@ Cada grupo deberá entregar su trabajo antes de la hora indicada, que generalmen
 
 ### Modalidad de entrega de actividades y tareas
 
-En este curso usamos **GIT** para todas las entregas, excepto la primera actividad. Es tu responsabilidad aprender a usar bien esta herramienta, aunque te ayudaremos. Puedes ver más sobre GIT, los repositorios y como entregar las tareas y actividades [aquí]().
+En este curso usamos **GIT** para todas las entregas, excepto la primera actividad. Es tu responsabilidad aprender a usar bien esta herramienta, aunque te ayudaremos. Puedes ver más sobre GIT, los repositorios y como entregar las tareas y actividades **próximamente en esta Wiki**.
 
 Otra cosa importante es que no se admitirán entregas por otro medio o fuera de plazo.
 
@@ -80,3 +80,5 @@ Se recomienda recurrir a esta instancia sólo cuando sea estrictamente necesario
 La página de [issues](https://github.com/IIC2233-2016-1/syllabus/issues) se utilizará como foro para preguntas. Si la pregunta es de contenido es muy probable que te conteste un docencio, mientras que si es de una tarea es probable que te conteste un tareo.
 
 Envía un mail a un ayudante sólo cuando se trate de algo muy particular. La gracia del foro es que tus compañeros también se benefician de las dudas, y tienes una respuesta más rápido.
+
+Es importante que sigas las normas del foro. Para más detalles visita la [guía del foro](https://github.com/IIC2233-2016-1/syllabus/wiki/Gu%C3%ADa-del-Foro)
