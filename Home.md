@@ -1,5 +1,3 @@
-## Índice de guías: 
+## Introducción al curso
 
-### Introducción al curso
-
-### Setup recomendado
+## Setup recomendado
