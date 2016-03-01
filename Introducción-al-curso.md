@@ -2,6 +2,10 @@ Bienvenidos al curso de Programación Avanzada. Este curso está especialmente e
 
 A menos que sepas bien como es este curso te recomendamos leer esta guía en el orden en que está.
 
+### Disclaimer
+
+Esta guía está entendida como una orientación. Su exactitud no está garantizada.
+
 ### Contenidos
 
 - [Cuerpo de Ayudantes](#cuerpo-de-ayudantes)
