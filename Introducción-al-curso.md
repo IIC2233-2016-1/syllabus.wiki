@@ -36,7 +36,7 @@ Poco después del término del plazo de entrega verás una *issue* en tu reposit
 
 Cuando se publiquen las notas, verás un post adicional en esa *issue* indicando tu nota desglosada según pauta con algunos comentarios. Además se entregará un medio de recorrección.
 
-**Si detectas algún problema, incluso si es de tipo administrativo, deberás hacer una recorrección. Tienes que recorregir en el plazo y medio y forma indicada en su momento ya que no se aceptarán reclamos posteriores.**
+**Si detectas algún problema, incluso si es de tipo administrativo, deberás hacer una recorrección. Tienes que recorregir en el plazo, medio y forma indicada en su momento ya que no se aceptarán reclamos posteriores.**
 
 Si hiciste recorrección la respuesta estará nuevamente en la misma *issue* cuando esté lista. 
 
@@ -44,7 +44,7 @@ Si hiciste recorrección la respuesta estará nuevamente en la misma *issue* cua
 
 Se publicarán las notas junto con una forma de recorregir.
 
-**Si detectas algún problema, incluso si es de tipo administrativo, deberás hacer una recorrección. Tienes que recorregir en el plazo y medio y forma indicada en su momento ya que no se aceptarán reclamos posteriores.**
+**Si detectas algún problema, incluso si es de tipo administrativo, deberás hacer una recorrección. Tienes que recorregir en el plazo, medio y forma indicada en su momento ya que no se aceptarán reclamos posteriores.**
 
 
 #### Apelación a recorrecciones
