@@ -1,3 +1,7 @@
+##### ¿Qué pasa si falto a una actividad? ¿La puedo recuperar?
+
+En ningún caso. Para el cálculo de la nota de actividades no se considera la peor nota. Esta nota que se borra es para cubrir los posibles imprevistos que tengan los alumnos.
+
 ##### No quiero trabajar con mi compañero en la actividad, o él no quiere trabajar conmigo ¿Podemos hacerla en forma individual?
 
 No.
