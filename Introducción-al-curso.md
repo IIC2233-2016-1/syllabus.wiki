@@ -34,9 +34,9 @@ Esto depende del tipo de evaluación:
 
 Poco después del término del plazo de entrega verás una *issue* en tu repositorio privado que indica qué *commit* es el que se revisará para esa entrega. No la borres ni la cierres.
 
-Cuando se publiquen las notas, verás un post adicional en esa *issue* indicando tu nota desglosada según pauta con algunos comentarios.
+Cuando se publiquen las notas, verás un post adicional en esa *issue* indicando tu nota desglosada según pauta con algunos comentarios. Además se entregará un medio de recorrección.
 
-**Si detectas algún problema, incluso si es de tipo administrativo, deberás hacer una recorrección. Tienes que recorregir en el plazo y medio indicado en su momento ya que no se aceptarán reclamos posteriores.**
+**Si detectas algún problema, incluso si es de tipo administrativo, deberás hacer una recorrección. Tienes que recorregir en el plazo y medio y forma indicada en su momento ya que no se aceptarán reclamos posteriores.**
 
 Si hiciste recorrección la respuesta estará nuevamente en la misma *issue* cuando esté lista. 
 
@@ -44,7 +44,21 @@ Si hiciste recorrección la respuesta estará nuevamente en la misma *issue* cua
 
 Se publicarán las notas junto con una forma de recorregir.
 
-**Si detectas algún problema, incluso si es de tipo administrativo, deberás hacer una recorrección. Tienes que recorregir en el plazo y medio indicado en su momento ya que no se aceptarán reclamos posteriores.**
+**Si detectas algún problema, incluso si es de tipo administrativo, deberás hacer una recorrección. Tienes que recorregir en el plazo y medio y forma indicada en su momento ya que no se aceptarán reclamos posteriores.**
+
+
+#### Apelación a recorrecciones
+
+Se podrá apelar al resultado de una recorrección hasta 3 días después de la publicación de los resultados.
+
+- Si es de **actividades** deberá mandar un mail al coordinador del curso con su caso.
+- Si es de **tareas** deberá mandar un mail a los jefes de tareas con copia al coordinador del curso con su caso.
+- Si es una **evaluación escrita** deberá mandar un mail a los jefes de docencia con copia al coordinador del curso con su caso.
+
+**El resultado de esta instancia es inapelable**.
+
+Se recomienda recurrir a esta instancia sólo cuando sea estrictamente necesario, pues los jefes demorarán en procesar su solicitud y probablemente la corrección sea un poco más estricta.
+
 
 ### Cuerpo de Ayudantes
 
