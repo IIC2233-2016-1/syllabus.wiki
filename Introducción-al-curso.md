@@ -22,10 +22,6 @@ Las áreas de docencia y tareas tienen dos encargados cada una. En el caso de do
 
 Además existen dos coordinadores generales, Belén Saldías y Jaime Castro. En este caso las responsabilidades de cada uno son distintas. La primera se preocupa de las *políticas* del curso y del contacto con los profesores, mientras que el segundo se preocupa de coordinar la operación del curso. **A efectos prácticos esto significa que para cualquier cosa que requieran los alumnos Jaime es el coordinador general** y que Belén no responderá o redirigirá los mails que le lleguen.
 
-#### ¿Entonces quiénes son los que ayudan en cátedra?
-
-Los ayudantes que van a las cátedras pueden pertenecer a cualquiera de las áreas.
-
 ### Modalidad de las clases
 
 Este curso sigue la modalidad de "Flipped Classroom". En la práctica esto significa que cada estudiante deberá estudiar los contenidos antes de las clases y en las cátedras se tienen actividades donde se resuelven dudas con los ayudantes y el profesor. También podrían haber controles sorpresa sobre la materia o lecturas anexas.
