@@ -1,0 +1,1 @@
+[Preguntas frecuentes](https://github.com/IIC2233-2016-1/syllabus/wiki/Preguntas-frecuentes)
