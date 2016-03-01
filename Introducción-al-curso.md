@@ -4,11 +4,27 @@ A menos que sepas bien como es este curso te recomendamos leer esta guía en el 
 
 ### Contenidos
 
+- [Cuerpo de Ayudantes](#cuerpo-de-ayudantes)
 - [Modalidad de las clases](#modalidad-de-las-clases)
 - [Modalidad de entrega de actividades y tareas](#modalidad-de-entrega-de-actividades-y-tareas)
 - [Modalidad de corrección y recorrección](#modalidad-de-corrección-y-recorrección)
-- [Cuerpo de Ayudantes](#cuerpo-de-ayudantes)
 - [Cómo pedir ayuda](#cómo-pedir-ayuda)
+
+### Cuerpo de Ayudantes
+
+Los ayudantes tienen una estructura organizativa que permiten que este curso funcione. En general se dividen en las siguientes áreas:
+
+- Docencia: Se preocupan de revisar las evaluaciones escritas del curso, de las ayudantías y del material de apoyo extra al material de clases.
+- Tareas: Se preocupan de crear y revisar las tareas del curso.
+- Actividades: Se preocupan de revisar las actividades en clases.
+
+Las áreas de docencia y tareas tienen dos encargados cada una. En el caso de docencia los encargados son Antonio Ossa e Ivania Donoso, mientra que para el área de tareas son Bastián Mavrakis y Matías Jünemann. En ambas áreas cada encargado tiene las mismas responsabilidades.
+
+Además existen dos coordinadores generales, Belén Saldías y Jaime Castro. En este caso las responsabilidades de cada uno son distintas. La primera se preocupa de las *políticas* del curso y del contacto con los profesores, mientras que el segundo se preocupa de coordinar la operación del curso. **A efectos prácticos esto significa que para cualquier cosa que requieran los alumnos Jaime es el coordinador general** y que Belén no responderá o redirigirá los mails que le lleguen.
+
+#### ¿Entonces quiénes son los que ayudan en cátedra?
+
+Los ayudantes que van a las cátedras pueden pertenecer a cualquiera de las áreas.
 
 ### Modalidad de las clases
 
@@ -58,23 +74,6 @@ Se podrá apelar al resultado de una recorrección hasta 3 días después de la 
 **El resultado de esta instancia es inapelable**.
 
 Se recomienda recurrir a esta instancia sólo cuando sea estrictamente necesario, pues los jefes demorarán en procesar su solicitud y probablemente la corrección sea un poco más estricta.
-
-
-### Cuerpo de Ayudantes
-
-Los ayudantes tienen una estructura organizativa que permiten que este curso funcione. En general se dividen en las siguientes áreas:
-
-- Docencia: Se preocupan de revisar las evaluaciones escritas del curso, de las ayudantías y del material de apoyo extra al material de clases.
-- Tareas: Se preocupan de crear y revisar las tareas del curso.
-- Actividades: Se preocupan de revisar las actividades en clases.
-
-Las áreas de docencia y tareas tienen dos encargados cada una. En el caso de docencia los encargados son Antonio Ossa e Ivania Donoso, mientra que para el área de tareas son Bastián Mavrakis y Matías Jünemann. En ambas áreas cada encargado tiene las mismas responsabilidades.
-
-Además existen dos coordinadores generales, Belén Saldías y Jaime Castro. En este caso las responsabilidades de cada uno son distintas. La primera se preocupa de las *políticas* del curso y del contacto con los profesores, mientras que el segundo se preocupa de coordinar la operación del curso. **A efectos prácticos esto significa que para cualquier cosa que requieran los alumnos Jaime es el coordinador general** y que Belén no responderá o redirigirá los mails que le lleguen.
-
-#### ¿Entonces quiénes son los que ayudan en cátedra?
-
-Los ayudantes que van a las cátedras pueden pertenecer a cualquiera de las áreas.
 
 ### Cómo pedir ayuda
 
