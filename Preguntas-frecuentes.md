@@ -1,3 +1,10 @@
+### Índice
+- [Actividades y clases](#actividades-y-clases)
+- [Tareas](#tareas)
+- [Varios](#varios)
+
+### Actividades y clases
+
 ##### ¿Qué pasa si falto a una actividad? ¿La puedo recuperar?
 
 En ningún caso. Para el cálculo de la nota de actividades no se considera la peor nota. Esta nota que se borra es para cubrir los posibles imprevistos que tengan los alumnos.
@@ -34,9 +41,13 @@ El curso es de modalidad presencial por lo que las actividades no se pueden hace
 
 No, pues las condiciones son claras: Las entregas son sólo por `GIT` con excepción de la primera actividad. Habrá una ayudantía para que aprenda a utilizar `GIT` pero finalmente recae en usted la responsabilidad de aprender como se usa y de pedir ayuda oportunamente.
 
+### Tareas
+
 ##### Mi tarea estaba para el 7 pero la subí tarde, ¿Puedo recorregir?
 
 No, pues no se permiten atrasos. Nuestra recomendación es que trabaje directamente en el repositorio, de manera que suba sus cambios frecuentemente al servidor.
+
+### Varios
 
 ##### Tengo una nota mal puesta, ¿Qué hago?
 
