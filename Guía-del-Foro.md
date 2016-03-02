@@ -31,3 +31,4 @@ Dentro de Issues, [las entradas se pueden etiquetar dentro de ciertas categoría
 * [Inválida](https://github.com/IIC2233-2016-1/syllabus/labels/Inv%C3%A1lida): La pregunta no cumple los estándares o viola el procedimiento descrito abajo.
 * [Meta-pregunta](https://github.com/IIC2233-2016-1/syllabus/labels/Meta-pregunta): Preguntas sobre cómo y qué preguntar.
 * [Tengo un error](https://github.com/IIC2233-2016-1/syllabus/labels/Tengo%20un%20error): Para preguntar sobre posibles soluciones a errores o bugs en códigos. 
+* [Setup](https://github.com/IIC2233-2016-1/syllabus/labels/Setup): Preguntas relacionadas con la instalación de Python, Git o alguna librería utilizada en el curso
