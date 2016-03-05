@@ -82,11 +82,7 @@ sudo pip3 install --upgrade matplotlib
 
 ### Mac OSX
 
-Si tienes **Homebrew** instalado puedes usar:
-
-```
-brew install python3
-```
+Para evitar problemas de versiones usemos [el instalador que nos ofrece Python en su página](https://www.python.org/downloads/release/python-344/)
 
 Instalaremos algunas de las librerías que usaremos en el curso
 ```
