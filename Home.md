@@ -7,5 +7,7 @@ Bienvenido a la Wiki de Programación Avanzada 2016-1.
 - [Cómo usar el foro](https://github.com/IIC2233-2016-1/syllabus/wiki/Gu%C3%ADa-del-Foro)
 
 #### Setup
-**¿Quieres instalarte todo lo necesario para el semestre?** Próximamente tendremos disponible una guía por sistema operativo.
+
+- [Software Obligatorio](https://github.com/IIC2233-2016-1/syllabus/wiki/Software-Obligatorio)
+- [Interfaces de Desarrollo](https://github.com/IIC2233-2016-1/syllabus/wiki/Interfaces-de-Desarrollo)
 
