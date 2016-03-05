@@ -1,6 +1,6 @@
 > Basado en el tutorial para IIC2233 (semestre 2015-2) por Patricio López Juri ([@mrpatiwi](https://github.com/mrpatiwi))
 
-> Cualquier duda sobre instalación, abre una [**issue en el foro**](https://github.com/IIC2233-2016-1/syllabus/issues/new?labels=Setup&body=+**Sistema+Operativo%3A**%0D%0A-+**Programa+a+instalar%3A**%0D%0A%0D%0A-+Foto+del+error%3A%0D%0A%0D%0A-+Descripción+del+problema%3A)
+> Cualquier duda sobre instalación, abre una [**issue en el foro**](https://github.com/IIC2233-2016-1/syllabus/issues/new?labels=Setup&body=-%20**Sistema%20Operativo%3A**%0A-%20**Programa%20a%20instalar%3A**%0A%0A-%20Foto%20del%20error%3A%0A%0A-%20Descripci%C3%B3n%20del%20problema%3A)
 
 Esta guía aun se encuentra en construcción y ante cualquier error/duda que tengas **¡no dudes en avisarnos a través del foro!** 
 
