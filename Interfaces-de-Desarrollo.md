@@ -279,4 +279,4 @@ Para ejecutar un archivo, hacemos *Segundo click* o *Click derecho* en uno, y pr
 
 ### PEP8
 
-Para formater el código en PEP8 debes ir a Code|Reformat code. Puedes ver las otras opciones de formateo de código en este [link](https://www.jetbrains.com/pycharm/help/reformatting-source-code.html)
+Para formater el código en PEP8 debes ir a *Code|Reformat code*. Puedes ver las otras opciones de formateo de código en este [link](https://www.jetbrains.com/pycharm/help/reformatting-source-code.html)
